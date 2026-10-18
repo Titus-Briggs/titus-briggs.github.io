@@ -42,8 +42,6 @@ repost:
 
 I've taken the chance to reflect on the years I spent at Nottingham Trent University — and on the tools and systems that quietly shaped how I work today.
 
-More than anything, I've realised that **good systems don't just help your work, they change the way you work.**
-
 <!--more-->
 
 ## Reflection
