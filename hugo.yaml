@@ -1,0 +1,94 @@
+baseURL: https://titus-briggs.github.io/
+
+theme: E25DX
+
+enableGitInfo: true
+enableRobotsTXT: true
+
+disableKinds: [ taxonomy, term ]
+
+defaultContentLanguage: en
+
+languages:
+  en:
+    weight: 1
+    languageName: English
+    languageCode: en-GB
+    contentDir: content/en
+    title: Titus Briggs
+    params:
+      description: Portfolio, Blog, Digital Notebook
+
+services:
+  googleAnalytics:
+    ID: ~ # To omit, put a ~ here
+
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: true
+    parser:
+      attribute:
+        block: true
+        title: true
+  tableOfContents:
+    pre: <nav id="TableOfContents" aria-label="Table of Contents">
+    post: </nav>
+
+params:
+  project:
+    startYear: 2025 # To omit, put a ~ here
+    presentYear: ~
+    repo:
+      main: https://github.com/Titus-Briggs/titus-briggs.github.io
+    themeColor:
+      light: '#ffffff'
+      dark: '#101010'
+
+  author:
+    name: Titus Briggs
+    url: https://github.com/Titus-Briggs
+
+  pagination:
+    size: 6
+
+  enableOGXSEO: false # No automated OG image generation
+  enablePageFind: false # Run pagefind --site dir after build
+
+  services:
+    umami: # To omit, put a ~ here & remove id, scriptPath lines
+      id: "5a9a7333-25a7-4efa-9d52-2c71531942d5"
+      scriptPath: https://cloud.umami.is/script.js
+
+
+# ------------------------------------------------------------------------------
+
+
+menus:
+  main:
+    - identifier: home
+      name: Home
+      pageRef: /
+      weight: 1
+      params:
+        icon: home
+    - identifier: docs
+      name: Portfolio
+      pageRef: /docs
+      weight: 2
+      params:
+        icon: menu_book
+    - identifier: blog
+      name: Blog
+      pageRef: /blog
+      weight: 3
+      params:
+        icon: news
+    - identifier: about
+      name: About Me
+      pageRef: /page/about
+      weight: 4
+      params:
+        icon: account_circle

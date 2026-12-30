@@ -1,0 +1,15 @@
+{{- if .IsHome }}
+  <meta name="google-site-verification" content="T8MjBXaAE0S__NMZrMqzleg5lVvkiQL6LrjMGPnbZeQ">
+{{- end }}
+{{- with site.Params.Services.Umami }}
+  <script defer src="{{ .ScriptPath }}" data-website-id="{{ .ID }}"></script>
+{{- end }}
+{{- with site.Config.Services.GoogleAnalytics.ID }}
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ . }}');
+  </script>
+{{- end }}

@@ -1,0 +1,33 @@
+items:
+  - col: col-5
+    icon: bento/rocket_launch
+    title: My Experience
+    description: |
+      My experience spans retail, ecommerce, product data and category management, giving me a broad understanding of the product lifecycle from supplier to customer.<br>
+      <br> My career has developed from managing product information and ecommerce performance into more commercially focused responsibilities, including buying, pricing, range development and supplier management.<br>
+      <br> This combination of operational experience and commercial awareness helps me understand not just which products to bring to market, but how to position, launch and manage them successfully.
+    badges: [Retail, Ecommerce, Buying]
+
+  - col: col-7
+    icon: bento/shield
+    title: Core Competencies
+    description: |
+      <strong><span style="color: #A3BFFA;">Buying & Category Management:</strong><br>
+      Product selection and range development, category performance analysis, opportunity identification, supplier sourcing and onboarding.<br>
+      <br> <strong><span style="color: #A3BFFA;">Commercial & Analytical:</strong><br>
+      Pricing and profitability analysis, sales performance, market insights, commercial planning and informed decision-making.<br>
+      <br> <strong><span style="color: #A3BFFA;">Product & Ecommerce:</strong><br>
+      Product lifecycle management, product data and PIM, digital merchandising and ecommerce optimisation.
+    badges: [Category Management, Pricing, PIM, Merchandising]
+
+  - col: col-12
+    icon: bento/extension
+    title: My Approach
+    description: |
+      <strong><span style="color: #A3BFFA;">Think Beyond the Purchase:</strong><br>
+      Having worked across the full product lifecycle, from supplier onboarding and product selection through to launch, ecommerce and ongoing performance, I understand how decisions made at each stage influence the next. This allows me to approach buying with a broader commercial perspective, considering not just the initial purchase but the long-term success of a product.<br>
+      <br> <strong><span style="color: #A3BFFA;">Make Informed Decisions:</strong><br>
+      I combine commercial judgement with sales data, market insights and performance analysis to identify opportunities and support profitable decisions.<br>
+      <br> <strong><span style="color: #A3BFFA;">Find Practical Solutions:</strong><br>
+      I enjoy simplifying complex processes, improving how products and categories are managed, and developing solutions that support sustainable growth.
+    badges: [Commercial Thinking, Analytical, Problem Solving]

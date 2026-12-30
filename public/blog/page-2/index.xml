@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sample Post on Titus Briggs</title>
+		<link>//localhost:1313/blog/page-2/</link>
+		<description>Recent content in Sample Post on Titus Briggs</description>
+		<generator>Hugo</generator>
+		<language>en-UK</language>
+		
+		
+		
+		
+			<lastBuildDate></lastBuildDate>
+		
+			<atom:link href="//localhost:1313/blog/page-2/index.xml" rel="self" type="application/rss+xml" />
+	</channel>
+</rss>

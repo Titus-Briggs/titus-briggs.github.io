@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Portfolios on Titus Briggs</title>
+		<link>//localhost:1313/portfolio/</link>
+		<description>Recent content in Portfolios on Titus Briggs</description>
+		<generator>Hugo</generator>
+		<language>en-UK</language>
+		
+		
+		
+		
+			<atom:link href="//localhost:1313/portfolio/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title></title>
+				<link>//localhost:1313/portfolio/page-1/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>//localhost:1313/portfolio/page-1/</guid>
+				<description>&lt;p&gt;This is a test&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title></title>
+				<link>//localhost:1313/portfolio/page-2/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>//localhost:1313/portfolio/page-2/</guid>
+				<description>&lt;p&gt;This is a second test&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Hello World</title>
+				<link>//localhost:1313/portfolio/hello-world/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>//localhost:1313/portfolio/hello-world/</guid>
+				<description>&lt;p&gt;Hello World/ Any Markdown&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Modules</title>
+				<link>//localhost:1313/portfolio/modules/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>//localhost:1313/portfolio/modules/</guid>
+				<description>&lt;p&gt;Module/ Any Markdown&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Overview</title>
+				<link>//localhost:1313/portfolio/overview/</link>
+				<pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+				<guid>//localhost:1313/portfolio/overview/</guid>
+				<description>&lt;p&gt;Overview/ Any Markdown&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

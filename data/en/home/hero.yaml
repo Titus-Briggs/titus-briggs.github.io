@@ -1,0 +1,15 @@
+badge: Portfolio · Blog · Digital Notebook
+
+svg: hero.svg
+
+title: Buying, E-commerce & Product Data
+
+description: A space bringing together my experience, projects and ideas, while documenting what I've learned along the way
+
+btn_primary:
+  label: Portfolio
+  url: /docs
+
+btn_secondary:
+  label: LinkedIn
+  url: https://www.linkedin.com/in/titus-briggs-1584b025a/

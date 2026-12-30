@@ -1,0 +1,6 @@
+---
+cascade:
+isBlog: true
+---
+
+
