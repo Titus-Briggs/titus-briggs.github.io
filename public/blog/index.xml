@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Titus Briggs</title>
-		<link>http://localhost:1313/blog/</link>
+		<link>https://titus-briggs.github.io/blog/</link>
 		<description>Recent content on Titus Briggs</description>
 		<generator>Hugo</generator>
 		<language>en-GB</language>
@@ -10,47 +10,47 @@
 		
 		
 		
-			<atom:link href="http://localhost:1313/blog/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://titus-briggs.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Why This Website Exists</title>
-				<link>http://localhost:1313/blog/why-this-website-exists/</link>
+				<link>https://titus-briggs.github.io/blog/why-this-website-exists/</link>
 				<pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/blog/why-this-website-exists/</guid>
+				<guid>https://titus-briggs.github.io/blog/why-this-website-exists/</guid>
 				<description>A quick look at why I started this website and its purpose.</description>
 			</item>
 			<item>
 				<title>Next Steps</title>
-				<link>http://localhost:1313/blog/next-steps/</link>
+				<link>https://titus-briggs.github.io/blog/next-steps/</link>
 				<pubDate>Sat, 14 Nov 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/blog/next-steps/</guid>
+				<guid>https://titus-briggs.github.io/blog/next-steps/</guid>
 				<description>Updates &amp;amp; more career direction</description>
 			</item>
 			<item>
 				<title>Taking Greater Ownership</title>
-				<link>http://localhost:1313/blog/taking-greater-ownership/</link>
+				<link>https://titus-briggs.github.io/blog/taking-greater-ownership/</link>
 				<pubDate>Sun, 27 Sep 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/blog/taking-greater-ownership/</guid>
+				<guid>https://titus-briggs.github.io/blog/taking-greater-ownership/</guid>
 				<description>Reflecting on how my role, responsibilities, and involvement across the business have developed over the past few months.</description>
 			</item>
 			<item>
 				<title>Product Data Assistant</title>
-				<link>http://localhost:1313/blog/product-data-assistant/</link>
+				<link>https://titus-briggs.github.io/blog/product-data-assistant/</link>
 				<pubDate>Sat, 13 Jun 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/blog/product-data-assistant/</guid>
+				<guid>https://titus-briggs.github.io/blog/product-data-assistant/</guid>
 				<description>My role &amp;amp; what I do</description>
 			</item>
 			<item>
 				<title>Workflow</title>
-				<link>http://localhost:1313/blog/workflow/</link>
+				<link>https://titus-briggs.github.io/blog/workflow/</link>
 				<pubDate>Sat, 21 Mar 2026 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/blog/workflow/</guid>
+				<guid>https://titus-briggs.github.io/blog/workflow/</guid>
 				<description>I&amp;rsquo;ve taken the chance to reflect on the years I spent at Nottingham Trent University — and on the tools and systems that quietly shaped how I work today.</description>
 			</item>
 			<item>
 				<title>Sport Performance Data Analytics</title>
-				<link>http://localhost:1313/blog/sport-performance-data-analytics/</link>
+				<link>https://titus-briggs.github.io/blog/sport-performance-data-analytics/</link>
 				<pubDate>Thu, 03 Jul 2025 00:00:00 +0000</pubDate>
-				<guid>http://localhost:1313/blog/sport-performance-data-analytics/</guid>
+				<guid>https://titus-briggs.github.io/blog/sport-performance-data-analytics/</guid>
 				<description>Nottingham | Aug 2023 to May 2024</description>
 			</item>
 	</channel>

@@ -25,7 +25,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: 0.147.9
+      HUGO_VERSION: 0.166.0
       HUGO_ENVIRONMENT: production
       TZ: Europe/London
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
@@ -68,7 +68,7 @@ jobs:
           hugo \
             --gc \
             --minify \
-            --baseURL "https://titusbriggs.github.io/" \
+            --baseURL "https://titus-briggs.github.io/" \
             --cacheDir "${{ runner.temp }}/hugo_cache"
 
       - name: Save Hugo Cache
